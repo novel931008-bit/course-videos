@@ -1,7 +1,7 @@
 {
   "title": "課程影片總覽",
   "description": "",
-  "updatedAt": "2026-11-27T23:07:11+08:00",
+  "updatedAt": "2026-11-28T01:17:13+08:00",
   "courses": [
     {
       "date": "2026-09-09",
@@ -44,6 +44,13 @@
       "unit": "surgery for bone tumor",
       "teacher": "馮逸卿醫師",
       "url": "https://youtu.be/XjZyFUAv_p0"
+    },
+    {
+      "date": "2026-11-28",
+      "subject": "內科學概論",
+      "unit": "11/27 內科學概論 陳俊龍醫師 pneumonia",
+      "teacher": "陳俊龍醫師",
+      "url": "https://youtu.be/oZGF0BqBrxc"
     }
   ]
 }
