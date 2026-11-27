@@ -1,7 +1,7 @@
 {
   "title": "課程影片總覽",
   "description": "",
-  "updatedAt": "2026-11-07T23:19:40+08:00",
+  "updatedAt": "2026-11-27T23:07:11+08:00",
   "courses": [
     {
       "date": "2026-09-09",
@@ -30,6 +30,20 @@
       "unit": "骨創基本概念",
       "teacher": "邱詠証醫師",
       "url": "https://youtu.be/owa_r12-CAU"
+    },
+    {
+      "date": "2026-11-25",
+      "subject": "內科學概論",
+      "unit": "lung cancer",
+      "teacher": "陳鴻仁醫師",
+      "url": "https://youtu.be/ZhyuyMcmk6w"
+    },
+    {
+      "date": "2026-11-26",
+      "subject": "內科學概論",
+      "unit": "surgery for bone tumor",
+      "teacher": "馮逸卿醫師",
+      "url": "https://youtu.be/XjZyFUAv_p0"
     }
   ]
 }
