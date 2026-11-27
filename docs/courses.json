@@ -1,7 +1,7 @@
 {
   "title": "課程影片總覽",
   "description": "",
-  "updatedAt": "2026-11-28T01:19:35+08:00",
+  "updatedAt": "2026-11-28T01:30:08+08:00",
   "courses": [
     {
       "date": "2026-09-09",
@@ -49,7 +49,7 @@
       "date": "2026-11-27",
       "subject": "內科學概論",
       "unit": "pneumonia",
-      "teacher": "陳俊龍醫師",
+      "teacher": "陳傑龍醫師",
       "url": "https://youtu.be/oZGF0BqBrxc"
     }
   ]
