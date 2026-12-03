@@ -1,7 +1,7 @@
 {
   "title": "課程影片總覽",
   "description": "",
-  "updatedAt": "2026-12-03T12:27:20+08:00",
+  "updatedAt": "2026-12-03T23:55:35+08:00",
   "courses": [
     {
       "date": "2026-09-09",
@@ -65,6 +65,27 @@
       "unit": "surgical management of mediastinal and pleural diseases",
       "teacher": "陳建勳醫師",
       "url": "https://youtu.be/oRIv2yMI2nQ"
+    },
+    {
+      "date": "2026-12-03",
+      "subject": "臨床診斷學",
+      "unit": "ABG interpretation",
+      "teacher": "李嘉翔醫師",
+      "url": "https://youtu.be/WVuTB0khjfA"
+    },
+    {
+      "date": "2026-12-03",
+      "subject": "內科學概論",
+      "unit": "asthma",
+      "teacher": "黃維俊醫師",
+      "url": "https://youtu.be/63gvRWxDo8E"
+    },
+    {
+      "date": "2026-12-03",
+      "subject": "內科學概論",
+      "unit": "chronic bronchitis, emphysema and  airway obstruction",
+      "teacher": "陳家弘醫師",
+      "url": "https://youtu.be/ICrY2ucH1og"
     }
   ]
 }
