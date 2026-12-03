@@ -1,7 +1,7 @@
 {
   "title": "課程影片總覽",
   "description": "",
-  "updatedAt": "2026-12-03T12:27:14+08:00",
+  "updatedAt": "2026-12-03T12:27:20+08:00",
   "courses": [
     {
       "date": "2026-09-09",
@@ -60,7 +60,7 @@
       "url": "https://youtu.be/8kEFlSDVKP8"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "subject": "外科學概論",
       "unit": "surgical management of mediastinal and pleural diseases",
       "teacher": "陳建勳醫師",
